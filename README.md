@@ -10,3 +10,7 @@ Currently, two official plugins are available:
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## Architecture
+
+A modern React SPA built with Vite. It follows a modular component-based architecture where each section of the landing page (Hero, Find, Model, Shop, About) is encapsulated in its own directory with dedicated CSS. The application uses a single-page layout managed by 'App.jsx' and is configured for deployment on GitHub Pages via 'gh-pages' and a specific 'base' path in 'vite.config.js'.
